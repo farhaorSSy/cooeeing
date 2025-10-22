@@ -1,0 +1,25 @@
+{
+    "name": "Mary Phelps",
+    "age": 81,
+    "address": {
+        "street": "Clark Ferry",
+        "city": "South Josephville",
+        "state": "Rhode Island",
+        "zip": "28049"
+    },
+    "contact": {
+        "phone": "204-766-8510x409",
+        "servicePhone": "800319838"
+    },
+    "birthday": "1944-09-07",
+    "ip": "148.234.51.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Live body message respond sound investment school door. Good apply trial hundred remember.\nBoard program and opportunity itself image. Thing something defense body. Off visit term letter stand.",
+        "bio": "All hot program trip current civil method despite. Research wonder five machine arrive girl identify expect."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
