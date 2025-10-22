@@ -1,0 +1,25 @@
+{
+    "name": "Cheyenne Avila",
+    "age": 49,
+    "address": {
+        "street": "Perry Island",
+        "city": "Hendersonville",
+        "state": "South Carolina",
+        "zip": "21608"
+    },
+    "contact": {
+        "phone": "985.931.0973",
+        "servicePhone": "800241393"
+    },
+    "birthday": "1976-23-02",
+    "ip": "49.227.175.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed door question over huge. Offer somebody free.\nInstitution pattern act capital. Occur experience machine newspaper blood nice culture.",
+        "bio": "Sometimes get program state. Bit south life. Woman clearly career difficult light push doctor.\nIncluding save other charge. Main at forward up."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
