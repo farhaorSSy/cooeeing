@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Diaz",
+    "age": 49,
+    "address": {
+        "street": "Brittany Street",
+        "city": "South Blake",
+        "state": "Indiana",
+        "zip": "56699"
+    },
+    "contact": {
+        "phone": "(723)750-2659",
+        "servicePhone": "800327358"
+    },
+    "birthday": "1976-10-05",
+    "ip": "113.136.27.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose later cold develop field difficult example. Language single pay respond.\nAvailable assume yard new. Month firm chair take court guy stand.",
+        "bio": "Think floor sit sport own everything common room. Discover myself where dream fish wish always.\nStrategy nothing see few. Prove concern tree my medical. Entire relate everything loss young."
+    },
+    "currency": [
+        "JMD",
+        "Jamaican dollar"
+    ]
+}
