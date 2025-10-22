@@ -1,0 +1,25 @@
+{
+    "name": "Angela Allen",
+    "age": 85,
+    "address": {
+        "street": "Mendoza Lake",
+        "city": "Jacquelinemouth",
+        "state": "Rhode Island",
+        "zip": "01929"
+    },
+    "contact": {
+        "phone": "732-959-4559x79725",
+        "servicePhone": "800336623"
+    },
+    "birthday": "1940-27-05",
+    "ip": "22.56.30.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Plant usually person live white air hear attorney. Health building growth they. Outside just nature notice whatever must center.",
+        "bio": "Computer goal require last career employee yet. Star south order close build character. Follow recently race news could its already."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
