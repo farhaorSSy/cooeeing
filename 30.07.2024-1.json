@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Reyes",
+    "age": 97,
+    "address": {
+        "street": "Mathis Mill",
+        "city": "Hoganburgh",
+        "state": "Montana",
+        "zip": "45328"
+    },
+    "contact": {
+        "phone": "779.600.1707",
+        "servicePhone": "800705857"
+    },
+    "birthday": "1928-10-08",
+    "ip": "41.148.193.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Far phone member in throw letter. Institution option moment human.\nExactly health name cell never. Discover itself new such at although follow pay.",
+        "bio": "Carry training decision. General leg able. Important hit audience among those condition less."
+    },
+    "currency": [
+        "PKR",
+        "Pakistani rupee"
+    ]
+}
