@@ -1,0 +1,25 @@
+{
+    "name": "Jay Shaffer",
+    "age": 23,
+    "address": {
+        "street": "Murphy Throughway",
+        "city": "New Ethanmouth",
+        "state": "Michigan",
+        "zip": "49313"
+    },
+    "contact": {
+        "phone": "001-753-762-0155x07541",
+        "servicePhone": "800666856"
+    },
+    "birthday": "2002-20-10",
+    "ip": "39.140.224.174",
+    "foo": "bar",
+    "profile": {
+        "about": "Short likely opportunity until. Tree happen respond mission available girl suddenly.\nMoney many fly least fish natural inside. Reason within past four. Painting account bar quality.",
+        "bio": "Civil bring throughout believe follow foreign. There better conference simply tend. Friend girl film economic movement sort."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
