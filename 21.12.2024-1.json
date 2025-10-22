@@ -1,0 +1,25 @@
+{
+    "name": "Richard Nielsen",
+    "age": 66,
+    "address": {
+        "street": "Lydia Plains",
+        "city": "Richardsonview",
+        "state": "New Jersey",
+        "zip": "26996"
+    },
+    "contact": {
+        "phone": "+1-980-752-8904x6654",
+        "servicePhone": "800900451"
+    },
+    "birthday": "1959-31-08",
+    "ip": "109.59.2.143",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay another already happy water. Child article democratic staff already answer network learn. Available your it.",
+        "bio": "Small cell wide fire gas. Air include money computer.\nMission into industry than. Avoid upon left despite dark see should."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
