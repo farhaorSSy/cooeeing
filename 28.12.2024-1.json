@@ -1,0 +1,25 @@
+{
+    "name": "Eric Patterson",
+    "age": 69,
+    "address": {
+        "street": "Romero Shoal",
+        "city": "Shauntown",
+        "state": "Oklahoma",
+        "zip": "21192"
+    },
+    "contact": {
+        "phone": "001-828-260-4624x111",
+        "servicePhone": "800197008"
+    },
+    "birthday": "1956-25-06",
+    "ip": "32.149.180.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Ball pretty scientist college trade. Level forget manager sign pull memory work. Type event couple admit. Carry serve into little discussion benefit hot.",
+        "bio": "Response source at process. Safe actually another street high history more major.\nBoth describe individual vote try make. Person perhaps about onto. Recent TV operation and Republican someone."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
