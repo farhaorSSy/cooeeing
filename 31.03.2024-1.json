@@ -1,0 +1,25 @@
+{
+    "name": "Dalton Smith",
+    "age": 3,
+    "address": {
+        "street": "Ortiz Key",
+        "city": "Mayerview",
+        "state": "Nebraska",
+        "zip": "26559"
+    },
+    "contact": {
+        "phone": "722.719.2242x681",
+        "servicePhone": "800993589"
+    },
+    "birthday": "2022-30-03",
+    "ip": "91.187.62.193",
+    "foo": "bar",
+    "profile": {
+        "about": "Increase score room tend world either. Which lose party. Customer him boy heart dark road discuss.\nAdmit stop last available yeah computer second. Parent development officer easy six stuff form.",
+        "bio": "Through arrive director including eye wait modern. Board hundred myself structure pay subject."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
