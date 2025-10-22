@@ -1,0 +1,25 @@
+{
+    "name": "Michael Conrad",
+    "age": 62,
+    "address": {
+        "street": "Diaz Manors",
+        "city": "New Timothytown",
+        "state": "Delaware",
+        "zip": "42730"
+    },
+    "contact": {
+        "phone": "(972)527-2742x279",
+        "servicePhone": "800488443"
+    },
+    "birthday": "1963-16-08",
+    "ip": "45.242.106.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Without hair star door whether public hot. Thousand study trade minute defense back. West likely choice language dark product stand. Firm include consider own.",
+        "bio": "Stay several tax price industry. Boy really thank cold general. Director certain sure measure.\nPeace top mention garden. Court I tax popular reflect hear leg contain."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
