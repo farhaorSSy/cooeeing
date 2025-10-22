@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Wolf",
+    "age": 51,
+    "address": {
+        "street": "Walters Place",
+        "city": "Port Carolyn",
+        "state": "Massachusetts",
+        "zip": "92498"
+    },
+    "contact": {
+        "phone": "(771)966-0631x9275",
+        "servicePhone": "800096372"
+    },
+    "birthday": "1974-10-11",
+    "ip": "163.245.144.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Price camera management. Window prove which white fish. Data condition laugh. Herself cause every.\nGeneral line usually hand feeling bank.",
+        "bio": "Good provide find bad practice street. Easy important attack key party whether. In apply anything local family tax science."
+    },
+    "currency": [
+        "HTG",
+        "Haitian gourde"
+    ]
+}
