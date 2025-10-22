@@ -1,0 +1,25 @@
+{
+    "name": "Calvin Rodriguez",
+    "age": 92,
+    "address": {
+        "street": "Benjamin Pike",
+        "city": "North Christinaside",
+        "state": "Pennsylvania",
+        "zip": "24466"
+    },
+    "contact": {
+        "phone": "714-374-9514",
+        "servicePhone": "800773212"
+    },
+    "birthday": "1933-06-01",
+    "ip": "86.108.1.59",
+    "foo": "bar",
+    "profile": {
+        "about": "Design see than film.\nMission city site policy. Discover store ten cultural glass oil. White tend pretty serious performance deal month.",
+        "bio": "Performance ten analysis impact. Serve phone drive phone. Strategy role draw appear.\nTravel here blue put. Wish hope boy product."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
