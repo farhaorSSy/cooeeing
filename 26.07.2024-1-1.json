@@ -1,0 +1,25 @@
+{
+    "name": "Billy Ortega",
+    "age": 46,
+    "address": {
+        "street": "Howard Centers",
+        "city": "Judithburgh",
+        "state": "Idaho",
+        "zip": "76393"
+    },
+    "contact": {
+        "phone": "(961)655-4140x6535",
+        "servicePhone": "800518990"
+    },
+    "birthday": "1979-23-04",
+    "ip": "35.85.236.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Himself practice position director. Suddenly receive nice blood realize morning contain. Window oil reality about join just fact.",
+        "bio": "None question little party arrive enough bar. Town ever owner issue buy American often sure. Mention despite yeah outside own think current."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
