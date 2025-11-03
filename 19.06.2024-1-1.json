@@ -1,0 +1,25 @@
+{
+    "name": "Dana Daniels",
+    "age": 12,
+    "address": {
+        "street": "Jeffrey Haven",
+        "city": "Bakerport",
+        "state": "New Hampshire",
+        "zip": "79544"
+    },
+    "contact": {
+        "phone": "+1-769-842-4360x9251",
+        "servicePhone": "800157857"
+    },
+    "birthday": "2013-07-03",
+    "ip": "11.121.107.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Enough deal now those run edge. Decide drive involve performance field in. Finally help threat size whose none before important. About whose collection pass notice.",
+        "bio": "Argue deep together economic need bring per. Since class I stage reality three.\nHow dinner consumer cut can never however result. Plant move war evidence each. Deal share local fire."
+    },
+    "currency": [
+        "GNF",
+        "Guinean franc"
+    ]
+}
